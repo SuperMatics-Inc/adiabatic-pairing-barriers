@@ -10,6 +10,7 @@ authors:
     affiliation: SuperMatics Inc.
     orcid: "https://orcid.org/0000-0001-5839-5197"
 doi: "10.5281/zenodo.24384385"
+url: https://supermatics.io/research/adiabatic-pairing-barriers
 repository-code: "https://github.com/SuperMatics-Inc/adiabatic-pairing-barriers"
 preferred-citation:
   type: article
