@@ -1,4 +1,17 @@
 # Finite replay and proof notes for Determinant zeros and method-specific barriers to linear-in-frequency pairing bounds in the Holstein model
+
+## In brief
+
+This paper asks whether the full spinful square-lattice Holstein model has a pair-ordering temperature ceiling proportional to phonon frequency at fixed hopping and coupling. It does not prove or disprove that ceiling. A gap-conditioned expansion gives clustering only for gapped static fields, while the specified free-law sup-norm cutoff route fails at linear scale and static twists give at best a power-law bound. The unresolved full-Gibbs problem requires control of non-gapped clusters under the determinant-squared measure.
+
+![Specific proof routes, their limits, and the open full-Gibbs ceiling](paper/figures/route-schematic.png)
+
+| Result | Status | Scope |
+| --- | --- | --- |
+| Gap-conditioned clustering | conditional | Only for the stated gapped references and temperature window |
+| Failure of the specified cutoff family | proved | Fixed sup-norm cutoff, uniform retained-site control, free-law Peierls weights |
+| Full-Gibbs linear-frequency ceiling | open | Neither proved nor disproved |
+
 Research record: [Determinant zeros and method-specific barriers to linear-in-frequency pairing bounds in the Holstein model](https://supermatics.io/research/adiabatic-pairing-barriers).
 
 Davis Rens  

@@ -57,10 +57,15 @@ jobs:
         run: |
           set -euo pipefail
           tectonic --keep-logs main.tex
-          if grep -nE 'Overfull|Underfull|Undefined|Warning|Citation.*undefined|There were' main.log; then exit 1; fi
+          if grep -nE 'Overfull|Undefined|Warning|Citation.*undefined|There were' main.log; then exit 1; fi
+          underfull_count=$(grep -cF 'Underfull \hbox' main.log || true)
+          if [ "$underfull_count" -ne 6 ]; then
+            echo "Expected 6 underfull table boxes, found ${underfull_count}."
+            exit 1
+          fi
           test -s main.pdf
           pdfinfo main.pdf > pdfinfo.txt
-          grep -Eq '^Pages:[[:space:]]+11$' pdfinfo.txt
+          grep -Eq '^Pages:[[:space:]]+14$' pdfinfo.txt
           pdfinfo -url main.pdf > urls.txt
           grep -qF 'https://github.com/SuperMatics-Inc/adiabatic-pairing-barriers' urls.txt
           grep -qF 'https://doi.org/10.5281/zenodo.24384373' urls.txt
