@@ -59,8 +59,8 @@ jobs:
           tectonic --keep-logs main.tex
           if grep -nE 'Overfull|Undefined|Warning|Citation.*undefined|There were' main.log; then exit 1; fi
           underfull_count=$(grep -cF 'Underfull \hbox' main.log || true)
-          if [ "$underfull_count" -ne 6 ]; then
-            echo "Expected 6 underfull table boxes, found ${underfull_count}."
+          if [ "$underfull_count" -ne 0 ]; then
+            echo "Expected no underfull boxes, found ${underfull_count}."
             exit 1
           fi
           test -s main.pdf

@@ -4,6 +4,7 @@
 \usepackage[hidelinks,pdfusetitle]{hyperref}
 \usepackage{microtype}
 \usepackage{graphicx}
+\usepackage{array}
 \usepackage{enumitem}
 \newcommand{\DOI}[1]{\mbox{\href{https://doi.org/#1}{\nolinkurl{#1}}}}
 \newtheorem{theorem}{Theorem}[section]
@@ -64,7 +65,7 @@ The linear-in-$\Omega$ ceiling for the full Gibbs state therefore remains open: 
 \caption{Results at a glance. Each result retains the stated hypotheses and scope.}
 \label{tab:results}
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{p{.23\linewidth}p{.39\linewidth}p{.12\linewidth}p{.17\linewidth}}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.23\linewidth}>{\raggedright\arraybackslash}p{.39\linewidth}>{\raggedright\arraybackslash}p{.12\linewidth}>{\raggedright\arraybackslash}p{.17\linewidth}}
 \hline
 Result & Conditions in short words & Status & Where \\
 \hline
