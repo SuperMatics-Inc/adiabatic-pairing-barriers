@@ -14,12 +14,12 @@ The README now begins with a four-sentence plain-language summary, the route-sch
 Build command, run from `paper/`:
 
 ```sh
-D:/dev/tools/tectonic/tectonic.exe -X compile main.tex --keep-logs --outdir ../_readable
+tectonic --keep-logs --outdir ../_readable main.tex
 ```
 
-The build succeeded (exit 0). The final log has no undefined references/citations or overfull boxes; it reports six underfull boxes in short table cells. The generated PDF is intentionally untracked at `_readable/main.pdf`; SHA-256: `509042b3b1dc1ab5aee418077832d99c17fedf785b8bad355ba4ec35fca743e7`. Page count: 11 before (release PDF noted in the existing README and admitted-hash record) and 14 after.
+The build succeeded on the Mac (exit 0); `pdfinfo` reports 14 pages. The admitted release PDF is 11 pages. The readable revision is intentionally untracked at `_readable/main.pdf`; SHA-256: `c8a3cfa6f48c73758281dbf17f22ced6be29f533e64bf4ee85079d2c45701d61`.
 
-`pdftoppm` was not available in the environment. As a substitute, rendered the only figure/table pages (2 and 3) at 80 dpi with PyMuPDF and inspected both PNGs using the read tool. The table fits without overfull lines; the figures and captions are legible, and the quantitative plot is labeled with its exact source and parameters.
+Rendered pages 2 and 3 with `pdftoppm` at 80 dpi from the Mac build and inspected both images. The results table fits; both figures and captions remain legible. The schematic states that the listed method limits are not a universal no-go result, and the cutoff annotation does not collide with the curve. Temporary page images are retained outside the repository under `D:/dev/scratch/mac/out/ad-reviewed-final/`.
 
 ## Verbatim check
 
